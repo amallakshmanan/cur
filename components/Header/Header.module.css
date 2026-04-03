@@ -1,0 +1,40 @@
+/* TOP NAVBAR */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 16px;
+  border-right: 1px solid #eee;
+}
+
+/* BUTTON CONTAINER (TOP) */
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* BUTTON CONTAINER (SIDEBAR) */
+.sideButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.active {
+  background-color: #005bb5;
+  color: white;
+}
